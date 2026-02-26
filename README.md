@@ -172,19 +172,19 @@ results/                  # Generated outputs (saved to Google Drive during exec
 
 ### Step-by-Step Breakdown
 
-| Step | Task | Status |
-|------|------|--------|
-| 1 | Data Setup & Stratified Split | ✅ Completed |
-| 2 | Exploratory Data Analysis (EDA) | ✅ Completed |
-| 3 | Classical ML: HOG + SVM/Random Forest | ✅ Completed |
-| 4 | Deep Learning: ResNet50 Fine-tuning | ✅ Completed |
-| 5 | Deep Learning: EfficientNet-B0 Fine-tuning | ✅ Completed |
-| 6 | Deep Learning: Vision Transformer (ViT-B/16) Fine-tuning | ✅ Completed |
-| 7 | Model Comparison & Analysis | ✅ Completed |
-| 8 | Ablation Study 1: Image Size (64×64 vs 128×128) | ✅ Completed |
-| 9 | Ablation Study 2: Data Augmentation (On vs Off) | ✅ Completed |
-| 10A | Comprehensive Metrics Computation | ✅ Completed |
-| 11 | Final Report & Interpretations | ✅ Completed |
+| Step | Task |
+|------|------|
+| 1 | Data Setup & Stratified Split |
+| 2 | Exploratory Data Analysis (EDA) |
+| 3 | Classical ML: HOG + SVM/Random Forest |
+| 4 | Deep Learning: ResNet50 Fine-tuning |
+| 5 | Deep Learning: EfficientNet-B0 Fine-tuning |
+| 6 | Deep Learning: Vision Transformer (ViT-B/16) Fine-tuning |
+| 7 | Model Comparison & Analysis |
+| 8 | Ablation Study 1: Image Size (64×64 vs 128×128) |
+| 9 | Ablation Study 2: Data Augmentation (On vs Off) |
+| 10A | Comprehensive Metrics Computation |
+| 11 | Final Report & Interpretations |
 
 ---
 
@@ -217,16 +217,9 @@ results/                  # Generated outputs (saved to Google Drive during exec
 
 ## 👤 Author
 
+Tim Cao
 **Mini-Project 1 Implementation**  
 Harvard Medical School | SHBT-261  
 February 2026
 
----
 
-## 📝 License
-
-Academic use for educational purposes.
-
----
-
-**Questions?** Contact: [Course Instructor]
